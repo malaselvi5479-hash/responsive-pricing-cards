@@ -1,0 +1,267 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f4f7ff;
+    color: #172554;
+    min-height: 100vh;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px 45px;
+    background: linear-gradient(135deg, #102a63, #2563eb);
+    color: white;
+}
+
+.tagline {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    color: #bfdbfe;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.subtitle {
+    color: #dbeafe;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.pricing-section {
+    width: 92%;
+    max-width: 1100px;
+    margin: 55px auto;
+    text-align: center;
+}
+
+.pricing-section h2 {
+    font-size: 27px;
+    margin-bottom: 25px;
+    color: #172554;
+}
+
+.billing-toggle {
+    display: inline-flex;
+    gap: 5px;
+    padding: 6px;
+    background: #e0eaff;
+    border-radius: 12px;
+    margin-bottom: 40px;
+}
+
+.billing-toggle button {
+    border: none;
+    padding: 11px 24px;
+    border-radius: 9px;
+    background: transparent;
+    color: #1e40af;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.billing-toggle button.active {
+    background: #2563eb;
+    color: white;
+    box-shadow: 0 4px 12px #2563eb44;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    gap: 24px;
+}
+
+.card {
+    position: relative;
+    background: white;
+    border: 1px solid #dbe5fa;
+    border-radius: 20px;
+    padding: 35px 25px;
+    box-shadow: 0 8px 25px rgba(30, 64, 175, 0.07);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(30, 64, 175, 0.15);
+}
+
+.card h3 {
+    font-size: 23px;
+    color: #1e40af;
+}
+
+.description {
+    color: #64748b;
+    font-size: 13px;
+    margin: 10px 0 25px;
+}
+
+.price-area {
+    margin-bottom: 25px;
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.currency {
+    font-size: 21px;
+    font-weight: 600;
+    color: #2563eb;
+}
+
+.price {
+    font-size: 43px;
+    font-weight: 800;
+    color: #172554;
+}
+
+.unit {
+    display: block;
+    width: 100%;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.card ul {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.card li {
+    padding: 10px 0;
+    font-size: 13px;
+    color: #475569;
+    border-bottom: 1px solid #eef2ff;
+}
+
+.choose-btn {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #2563eb;
+    border-radius: 10px;
+    background: white;
+    color: #2563eb;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.choose-btn:hover {
+    background: #2563eb;
+    color: white;
+}
+
+.popular {
+    border: 2px solid #2563eb;
+    transform: scale(1.04);
+    box-shadow: 0 12px 30px #2563eb22;
+}
+
+.popular:hover {
+    transform: scale(1.04) translateY(-6px);
+}
+
+.popular .choose-btn {
+    background: #2563eb;
+    color: white;
+}
+
+.popular .choose-btn:hover {
+    background: #1d4ed8;
+}
+
+.popular-badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #2563eb;
+    color: white;
+    padding: 7px 20px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+button:focus-visible {
+    outline: 3px solid #172554;
+    outline-offset: 4px;
+}
+
+@media (max-width: 800px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 430px;
+        margin: auto;
+    }
+
+    .popular {
+        order: -1;
+        transform: none;
+    }
+
+    .popular:hover {
+        transform: translateY(-6px);
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 400px) {
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .pricing-section h2 {
+        font-size: 22px;
+    }
+
+    .card {
+        padding: 28px 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+
+    .card:hover,
+    .popular:hover {
+        transform: none;
+    }
+}
